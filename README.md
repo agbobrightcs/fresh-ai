@@ -1,0 +1,2 @@
+# fresh-ai
+Scam Detective 
